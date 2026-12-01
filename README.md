@@ -102,7 +102,7 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 
 ### Let's build something
 
-Whether it's a new idea, a dashboard your team needs, or an app that's stuck, send me a few lines about it. I'll reply with how I'd approach it and what it would take.
+Whether it's a new idea, a dashboard your team needs, or an app that's stuck, send me a few lines about it. I'll reply with how I'd approach it, a rough timeline, and a ballpark cost.
 
 📩 [wahid@bashbits.io](mailto:wahid@bashbits.io)
 
