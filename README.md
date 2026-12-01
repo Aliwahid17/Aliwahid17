@@ -12,9 +12,9 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,nestjs,tailwind,mongodb,redis,supabase,docker,git,github&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,nestjs,tailwind,mongodb,redis,supabase,docker,git,github&theme=light">
-    <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,nestjs,tailwind,mongodb,redis,supabase,docker,git,github&theme=light" alt="TypeScript, JavaScript, Next.js, React, Node.js, NestJS, Tailwind CSS, MongoDB, Redis, Supabase, Docker, Git, GitHub">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=light">
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=light" alt="TypeScript, JavaScript, Next.js, React, Node.js, NestJS, Tailwind CSS, MongoDB, Redis, Supabase, Docker, Git, GitHub">
   </picture>
 </p>
 
