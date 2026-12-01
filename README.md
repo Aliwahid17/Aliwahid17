@@ -10,13 +10,52 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 - **App rescue.** Slow, broken or half-finished apps, fixed starting with what matters most.
 - **Ongoing development.** A senior developer on your product week after week, during your business hours.
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=light">
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnextjs%2Creact%2Cnodejs%2Cnestjs%2Ctailwind%2Cmongodb%2Credis%2Csupabase%2Cdocker%2Cgit%2Cgithub&theme=light" alt="TypeScript, JavaScript, Next.js, React, Node.js, NestJS, Tailwind CSS, MongoDB, Redis, Supabase, Docker, Git, GitHub">
-  </picture>
-</p>
+<details open>
+<summary><b>Tech I work with</b></summary>
+<br>
+<b>Frontend</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cangular%2Ctailwind&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cangular%2Ctailwind&theme=light">
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cangular%2Ctailwind&theme=light" alt="TypeScript, JavaScript, React, Next.js, Svelte, Angular, Tailwind CSS">
+</picture><br>
+<sub>Also: SvelteKit, shadcn/ui</sub>
+<br><br>
+<b>Backend</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs%2Cpy%2Cdjango%2Cfastapi%2Cflask%2Cgo&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs%2Cpy%2Cdjango%2Cfastapi%2Cflask%2Cgo&theme=light">
+  <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cnestjs%2Cpy%2Cdjango%2Cfastapi%2Cflask%2Cgo&theme=light" alt="Node.js, Express, NestJS, Python, Django, FastAPI, Flask, Go">
+</picture><br>
+<sub>Also: Celery, REST APIs</sub>
+<br><br>
+<b>Databases</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Csupabase%2Cfirebase&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Csupabase%2Cfirebase&theme=light">
+  <img src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Cmongodb%2Credis%2Csupabase%2Cfirebase&theme=light" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase">
+</picture>
+<br><br>
+<b>Mobile</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter&theme=light">
+  <img src="https://skillicons.dev/icons?i=flutter&theme=light" alt="Flutter">
+</picture><br>
+<sub>Also: Expo (React Native), Ionic</sub>
+<br><br>
+<b>Cloud & DevOps</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Caws%2Cgcp%2Cazure%2Cvercel%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Caws%2Cgcp%2Cazure%2Cvercel%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&theme=light">
+  <img src="https://skillicons.dev/icons?i=docker%2Caws%2Cgcp%2Cazure%2Cvercel%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&theme=light" alt="Docker, AWS, Google Cloud, Azure, Vercel, Nginx, GitHub Actions, Git, GitHub">
+</picture><br>
+<sub>Also: DigitalOcean, CI/CD</sub>
+<br><br>
+<b>AI &amp; Integrations</b><br>
+<sub>LangChain · OpenAI, Claude and Gemini APIs · Ollama · Trigger.dev · Pandas · NumPy · Stripe · HubSpot API · OAuth 2.0 · Amadeus GDS · Mailgun · Payload CMS · Strapi · Ghost CMS · n8n · Zod</sub>
+
+</details>
 
 ### Highlights
 
