@@ -1,4 +1,4 @@
- ## About me
+## About me
 
 I'm Wahid, a senior full-stack developer from India. I've spent 5+ years building web and mobile products for startups and growing companies, and I also run [Bashbits](https://bashbits.io).
 
@@ -9,6 +9,19 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 - **App audits.** A clear review of your app: what's broken, what's risky and what to fix first.
 - **App rescue.** Slow, broken or half-finished apps, fixed starting with what matters most.
 - **Ongoing development.** A senior developer on your product week after week, during your business hours.
+
+### Highlights
+
+- 50+ projects shipped
+- Top Rated on Upwork
+- Made a dashboard with millions of records load in milliseconds instead of seconds
+- Work across US and European business hours
+
+### How I work
+
+- **Your code, your repository.** Everything lives in your GitHub from day one, with full access.
+- **Small, working steps.** You see real progress every week, not a big reveal at the end.
+- **Fix what matters first.** When something's broken, I start with what's costing you the most.
 
 ### Tech I work with
 
@@ -84,19 +97,6 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
   <img src="https://img.shields.io/badge/n8n-134e4a?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Zod-134e4a?style=for-the-badge&logo=zod&logoColor=white" alt="Zod">
 </p>
-
-### Highlights
-
-- 50+ projects shipped
-- Top Rated on Upwork
-- Made a dashboard with millions of records load in milliseconds instead of seconds
-- Work across US and European business hours
-
-### How I work
-
-- **Your code, your repository.** Everything lives in your GitHub from day one, with full access.
-- **Small, working steps.** You see real progress every week, not a big reveal at the end.
-- **Fix what matters first.** When something's broken, I start with what's costing you the most.
 
 ---
 
