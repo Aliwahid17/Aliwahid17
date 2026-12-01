@@ -10,9 +10,8 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 - **App rescue.** Slow, broken or half-finished apps, fixed starting with what matters most.
 - **Ongoing development.** A senior developer on your product week after week, during your business hours.
 
-<details open>
-<summary><b>Tech I work with</b></summary>
-<br>
+### Tech I work with
+
 <b>Frontend</b><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Csvelte%2Cangular%2Ctailwind&theme=dark">
@@ -54,8 +53,6 @@ I'm Wahid, a senior full-stack developer from India. I've spent 5+ years buildin
 <br><br>
 <b>AI &amp; Integrations</b><br>
 <img src="https://img.shields.io/badge/LangChain-134e4a?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/OpenAI%2C%20Claude%20and%20Gemini%20APIs-134e4a?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI, Claude and Gemini APIs"> <img src="https://img.shields.io/badge/Ollama-134e4a?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/Trigger.dev-134e4a?style=for-the-badge" alt="Trigger.dev"> <img src="https://img.shields.io/badge/Pandas-134e4a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-134e4a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Stripe-134e4a?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/HubSpot%20API-134e4a?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot API"> <img src="https://img.shields.io/badge/OAuth%202.0-134e4a?style=for-the-badge" alt="OAuth 2.0"> <img src="https://img.shields.io/badge/Amadeus%20GDS-134e4a?style=for-the-badge" alt="Amadeus GDS"> <img src="https://img.shields.io/badge/Mailgun-134e4a?style=for-the-badge&logo=mailgun&logoColor=white" alt="Mailgun"> <img src="https://img.shields.io/badge/Payload%20CMS-134e4a?style=for-the-badge&logo=payloadcms&logoColor=white" alt="Payload CMS"> <img src="https://img.shields.io/badge/Strapi-134e4a?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi"> <img src="https://img.shields.io/badge/Ghost%20CMS-134e4a?style=for-the-badge&logo=ghost&logoColor=white" alt="Ghost CMS"> <img src="https://img.shields.io/badge/n8n-134e4a?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Zod-134e4a?style=for-the-badge&logo=zod&logoColor=white" alt="Zod">
-
-</details>
 
 ### Highlights
 
